@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Estimated minutes saved per automation type">
+<rect width="880" height="460" fill="#120e1f"/>
+<text x="70" y="36" fill="#f3efff" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1273 · Recruitment Assistant — minutes saved by automation</text>
+<text x="70" y="57" fill="#a99bc9" font-family="system-ui,sans-serif" font-size="13">Fictional demo candidates · 2026-12-17 · total 94 min (1.57 h) · drafts only, nothing is sent</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="380.0" x2="850" y2="380.0" stroke="#2e2150" stroke-width="1"/><text x="60" y="384.0" fill="#a99bc9" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="302.5" x2="850" y2="302.5" stroke="#2e2150" stroke-width="1"/><text x="60" y="306.5" fill="#a99bc9" font-size="12" text-anchor="end">9</text>
+<line x1="70" y1="225.0" x2="850" y2="225.0" stroke="#2e2150" stroke-width="1"/><text x="60" y="229.0" fill="#a99bc9" font-size="12" text-anchor="end">18</text>
+<line x1="70" y1="147.5" x2="850" y2="147.5" stroke="#2e2150" stroke-width="1"/><text x="60" y="151.5" fill="#a99bc9" font-size="12" text-anchor="end">27</text>
+<line x1="70" y1="70.0" x2="850" y2="70.0" stroke="#2e2150" stroke-width="1"/><text x="60" y="74.0" fill="#a99bc9" font-size="12" text-anchor="end">36</text>
+<rect x="116.8" y="70.0" width="101.4" height="310.0" rx="10" fill="#c4b5fd"/>
+<text x="167.5" y="60.0" fill="#f3efff" font-size="15" font-weight="bold" text-anchor="middle">36 min</text>
+<text x="167.5" y="406" fill="#e6defc" font-size="13.5" text-anchor="middle">Schedule interview</text>
+<text x="167.5" y="427" fill="#9d8fc4" font-size="11.5" text-anchor="middle">3 actions</text>
+<rect x="311.8" y="173.3" width="101.4" height="206.7" rx="10" fill="#a78bfa"/>
+<text x="362.5" y="163.3" fill="#f3efff" font-size="15" font-weight="bold" text-anchor="middle">24 min</text>
+<text x="362.5" y="406" fill="#e6defc" font-size="13.5" text-anchor="middle">Request documents</text>
+<text x="362.5" y="427" fill="#9d8fc4" font-size="11.5" text-anchor="middle">3 actions</text>
+<rect x="506.8" y="173.3" width="101.4" height="206.7" rx="10" fill="#8b5cf6"/>
+<text x="557.5" y="163.3" fill="#f3efff" font-size="15" font-weight="bold" text-anchor="middle">24 min</text>
+<text x="557.5" y="406" fill="#e6defc" font-size="13.5" text-anchor="middle">Follow-up</text>
+<text x="557.5" y="427" fill="#9d8fc4" font-size="11.5" text-anchor="middle">4 actions</text>
+<rect x="701.8" y="293.9" width="101.4" height="86.1" rx="10" fill="#e9d5ff"/>
+<text x="752.5" y="283.9" fill="#f3efff" font-size="15" font-weight="bold" text-anchor="middle">10 min</text>
+<text x="752.5" y="406" fill="#e6defc" font-size="13.5" text-anchor="middle">Draft feedback</text>
+<text x="752.5" y="427" fill="#9d8fc4" font-size="11.5" text-anchor="middle">1 action</text>
+</g>
+</svg>
