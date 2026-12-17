@@ -1,0 +1,15 @@
+{
+  "name": "ara1273-recruitment-assistant",
+  "version": "1.0.0",
+  "description": "Recruitment Assistant (Assistente de Recrutamento): local automation queue for repetitive recruiting tasks — schedule interviews, request documents, follow-ups and feedback drafts, with minutes-saved estimate. Drafts only, nothing is sent. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
